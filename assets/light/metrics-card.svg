@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="100%">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="mBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6c2cf"/>
+      <stop offset="100%" stop-color="#d0d7de"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="876" height="182" rx="14" fill="url(#mBg)" stroke="url(#mBorder)" stroke-width="1.5"/>
+
+  <!-- Section Header -->
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#1a7f37">// telemetry &amp; architecture</text>
+  <text x="32" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328">Systems Architecture &amp; Language Footprint</text>
+
+  <!-- Multi-Segment Language Progress Bar -->
+  <g transform="translate(32, 82)">
+    <rect x="0" y="0" width="816" height="12" rx="6" fill="#eaeef2"/>
+    <rect x="0" y="0" width="310" height="12" rx="6" fill="#3178c6"/>
+    <rect x="312" y="0" width="196" height="12" fill="#3572A5"/>
+    <rect x="510" y="0" width="130" height="12" fill="#dea584"/>
+    <rect x="642" y="0" width="98" height="12" fill="#F05138"/>
+    <rect x="742" y="0" width="74" height="12" rx="6" fill="#777BB4"/>
+  </g>
+
+  <!-- Language Legend Row -->
+  <g transform="translate(32, 118)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#32383f">
+    <circle cx="6" cy="-4" r="5" fill="#3178c6"/>
+    <text x="18" y="0"><tspan font-weight="600" fill="#1f2328">TypeScript / React 19</tspan> <tspan fill="#6e7781">38%</tspan></text>
+
+    <circle cx="196" cy="-4" r="5" fill="#3572A5"/>
+    <text x="208" y="0"><tspan font-weight="600" fill="#1f2328">Python / Django</tspan> <tspan fill="#6e7781">24%</tspan></text>
+
+    <circle cx="356" cy="-4" r="5" fill="#dea584"/>
+    <text x="368" y="0"><tspan font-weight="600" fill="#1f2328">Rust / Tauri 2</tspan> <tspan fill="#6e7781">16%</tspan></text>
+
+    <circle cx="496" cy="-4" r="5" fill="#F05138"/>
+    <text x="508" y="0"><tspan font-weight="600" fill="#1f2328">Swift 6 / CoreML</tspan> <tspan fill="#6e7781">12%</tspan></text>
+
+    <circle cx="654" cy="-4" r="5" fill="#777BB4"/>
+    <text x="666" y="0"><tspan font-weight="600" fill="#1f2328">PHP / Multi-Tenant</tspan> <tspan fill="#6e7781">10%</tspan></text>
+  </g>
+
+  <!-- Key Engineering Guarantees Row -->
+  <g transform="translate(32, 142)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#57606a">
+    <rect x="0" y="0" width="256" height="26" rx="6" fill="#f1f5f9" stroke="#d0d7de"/>
+    <text x="128" y="17" text-anchor="middle">runtime: <tspan fill="#1a7f37" font-weight="600">native desktop + local LLM</tspan></text>
+
+    <rect x="272" y="0" width="272" height="26" rx="6" fill="#f1f5f9" stroke="#d0d7de"/>
+    <text x="408" y="17" text-anchor="middle">targets: <tspan fill="#0550ae" font-weight="600">macOS · Windows · Linux · Web</tspan></text>
+
+    <rect x="560" y="0" width="256" height="26" rx="6" fill="#f1f5f9" stroke="#d0d7de"/>
+    <text x="688" y="17" text-anchor="middle">privacy: <tspan fill="#0969da" font-weight="600">100% on-device execution</tspan></text>
+  </g>
+</svg>

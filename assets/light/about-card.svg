@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="100%">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="aboutBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6c2cf"/>
+      <stop offset="100%" stop-color="#d0d7de"/>
+    </linearGradient>
+    <linearGradient id="pillarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="876" height="336" rx="14" fill="url(#aboutBg)" stroke="url(#aboutBorder)" stroke-width="1.5"/>
+
+  <!-- Section Header -->
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#1a7f37">// about</text>
+  <text x="32" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328">What I Do</text>
+
+  <!-- Main Narrative -->
+  <text x="32" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#32383f">
+    I'm a full-stack engineer working across <tspan fill="#1f2328" font-weight="600">Django, PHP, TypeScript, and Rust</tspan> — building production CMS platforms,
+  </text>
+  <text x="32" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#32383f">
+    multi-tenant admin panels, and native desktop developer workspaces that orchestrate distributed AI coding agents.
+  </text>
+
+  <!-- 3 Pillars Grid -->
+  <!-- Pillar 1 -->
+  <g transform="translate(32, 140)">
+    <rect x="0" y="0" width="260" height="168" rx="12" fill="url(#pillarBg)" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#ddf4ff" stroke="#80ccff" stroke-width="1"/>
+    <text x="34" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#0969da" font-weight="700">&gt;_</text>
+    <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">Multi-Agent Orchestration</text>
+    <text x="18" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">Cross-platform desktop command</text>
+    <text x="18" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">centers that coordinate</text>
+    <text x="18" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#0550ae" font-weight="600">Claude Code, Antigravity &amp; OpenCode</text>
+    <text x="18" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">across parallel terminals.</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(310, 140)">
+    <rect x="0" y="0" width="260" height="168" rx="12" fill="url(#pillarBg)" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#dafbe1" stroke="#82e596" stroke-width="1"/>
+    <text x="34" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#1a7f37" font-weight="700">AI</text>
+    <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">Local-First AI Tooling</text>
+    <text x="18" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">Privacy-first applications built on</text>
+    <text x="18" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#0550ae" font-weight="600">on-device Whisper &amp; local Ollama</text>
+    <text x="18" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">LLMs — zero cloud lock-in, zero</text>
+    <text x="18" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">telemetry, native performance.</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(588, 140)">
+    <rect x="0" y="0" width="260" height="168" rx="12" fill="url(#pillarBg)" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#ddf4ff" stroke="#80ccff" stroke-width="1"/>
+    <text x="34" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#0550ae" font-weight="700">{}</text>
+    <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328">Production Systems &amp; CMS</text>
+    <text x="18" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">End-to-end multi-tenant platforms,</text>
+    <text x="18" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">automated portals, and bridges built</text>
+    <text x="18" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#0550ae" font-weight="600">with Django, PHP, Tauri &amp; React</text>
+    <text x="18" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">that hold up in production.</text>
+  </g>
+</svg>
